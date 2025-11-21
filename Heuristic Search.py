@@ -18,6 +18,7 @@ heuristic = {
     'G': 0
 }
 
+# implementasi A* Search
 import heapq
 
 def astar(graph, start, goal, heuristic):
